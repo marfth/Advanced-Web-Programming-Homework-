@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 12px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #999; padding: 6px 10px; text-align: left; }
+th { background: #1f3a5f; color: #fff; }
+.save-status { font-size: 0.85em; }
+.save-status.ok { color: #1e8449; }
+.save-status.ko { color: #c0392b; }

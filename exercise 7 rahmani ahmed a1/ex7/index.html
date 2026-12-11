@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Session - Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Session - Advanced Web Programming</h1>
+
+  <table id="attendance" data-session="1">
+    <thead>
+      <tr><th>Last Name</th><th>First Name</th><th>Present</th><th>Participated</th><th>Saved</th></tr>
+    </thead>
+    <tbody>
+      <tr data-id="1"><td>Benali</td><td>Sara</td>
+        <td><input type="checkbox" class="present"></td>
+        <td><input type="checkbox" class="participated"></td>
+        <td><span class="save-status"></span></td></tr>
+      <tr data-id="2"><td>Attaoui</td><td>Karim</td>
+        <td><input type="checkbox" class="present"></td>
+        <td><input type="checkbox" class="participated"></td>
+        <td><span class="save-status"></span></td></tr>
+      <tr data-id="3"><td>Zerrouki</td><td>Amina</td>
+        <td><input type="checkbox" class="present"></td>
+        <td><input type="checkbox" class="participated"></td>
+        <td><span class="save-status"></span></td></tr>
+    </tbody>
+  </table>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="ex7.js"></script>
+</body>
+</html>
